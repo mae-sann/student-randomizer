@@ -1,0 +1,129 @@
+
+* {
+  box-sizing: border-box;
+  margin: 10;
+  padding: 10;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: #c8cfd6;
+  color: #1e293b;
+  line-height: 1.5;
+  padding: 24px;
+}
+
+/* ===== Container ===== */
+.container {
+  max-width: 800px;
+  margin: 24px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.container h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== Textarea ===== */
+textarea {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #e2e8f0;
+  background: #f8fafc;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  resize: vertical;
+  min-height: 140px;
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #82a0d1;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+  background: #ffffff;
+}
+
+/* ===== Controls (Buttons) ===== */
+.controls {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.controls button {
+  padding: 12px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#randomizeBtn {
+  background: linear-gradient(90deg, #3b82f6, #2563eb);
+  color: #ffffff;
+}
+
+#randomizeBtn:hover {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  transform: translateY(-2px);
+}
+
+#clearBtn {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+#clearBtn:hover {
+  background: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ===== Display Area ===== */
+#display {
+  margin-top: 28px;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  padding: 28px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #ffffff, #f9fafb);
+  border: 2px solid #e2e8f0;
+  min-height: 80px;
+  color: #0f172a;
+}
+
+#display.anim {
+  transition: transform 0.12s ease;
+  transform: scale(1.05);
+}
+
+#display.final {
+  animation: pop 700ms ease forwards;
+  background: linear-gradient(90deg, #06b6d4, #3b82f6);
+  color: white;
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+  100% { transform: scale(1.05); }
+}
+
+/* ===== Notes ===== */
+.notes {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 14px;
+  text-align: center;
+}
